@@ -7,7 +7,7 @@ You may be able to work on `python 3.6` with the `dataclasses` module installed.
 
 ### linux
 
-I recommend using a python version manager on these OSes to easily manage your python environment.
+We recommend using a python version manager on these OSes to easily manage your python environment.
 [Pyenv](https://github.com/pyenv/pyenv-installer) works particularly well, follow the instructions at the link.
 Once pyenv is installed [find your os in this list](https://github.com/pyenv/pyenv/wiki/Common-build-problems) and run the commands provided.
 Then install the latest version of python by running `pyenv install VERSION` where 'VERSION' is `3.7.4` or later.
