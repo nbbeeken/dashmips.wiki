@@ -34,6 +34,8 @@ If the python version is correct and pip also prints a version we can install / 
 
 'pip install --upgrade dashmips'
 
+#### FIXME: WINDOWS HOW TO SET PATH CORRECTLY
+
 ### Getting Started
 
 Here's your obligatory hello world, give it a whirl! Save the following code to a plain text file named "hello.mips". (The extension is not required to be .mips but you will notice the documentation uses the .mips extension in later examples.)
@@ -126,9 +128,8 @@ NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS C
 
 7. Click on the 4th symbol of the left above extensions titled run.
 
-8. Click 'create launch.json file' and the file should be automatically generated.
+8. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
 
-9. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: Run Current File').
-!!!
-(Note: without the Dashmips interpreter working, this will also not be functional at the moment)
-!!!
+9. Open and view the file that you want to debug.
+
+10. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: Run Current File').
