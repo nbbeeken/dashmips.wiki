@@ -27,12 +27,12 @@ Windows users can use cmd or powershell found in Windows System or Windows Power
 
 Test the following commands to confirm:
 
-'python --version'
-'pip --version'
+`python --version`
+`pip --version`
 
 If the python version is correct and pip also prints a version we can install / upgrade dashmips:
 
-'pip install --upgrade dashmips'
+`pip install --upgrade dashmips`
 
 #### FIXME: WINDOWS HOW TO SET PATH CORRECTLY
 
@@ -70,7 +70,7 @@ NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS C
 
 ### For Windows users
 
-1. Go to <https://code.visualstudio.com/download>
+1. Go to <https://code.visualstudio.com/download>.
 
 2. Download the appropriate zip file for Windows on the left (the download should start automatically).
 
@@ -98,7 +98,7 @@ NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS C
 
 ### For MacOS users
 
-1. Go to <https://code.visualstudio.com/download>
+1. Go to <https://code.visualstudio.com/download>.
 
 2. Download the appropriate zip file for Mac OS on the right (the download should start automatically).
 
