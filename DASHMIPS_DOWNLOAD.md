@@ -40,7 +40,7 @@ If the python version is correct and pip also prints a version we can install / 
 
 Here's your obligatory hello world, give it a whirl! Save the following code to a plain text file named "hello.mips". (The extension is not required to be .mips but you will notice the documentation uses the .mips extension in later examples.)
 
-.data
+`.data
     hello_str: .asciiz "Hello, World!\n"
 
 .text
@@ -51,14 +51,14 @@ main:
 
     li      $a0, 0          # set exit code
     li      $v0, 10         # 10 is the syscall to exit
-    syscall
+    syscall`
 
 Now in your terminal you can run the command:
 
 dashmips run hello.mips
 And of course you can expect:
 
-'Hello, World!'
+`'Hello, World!'`
 
 !!!
 NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS COMMAND WILL CRASH.  WE WILL BE UPDATING IT DURING THE UPCOMING MEETING.
