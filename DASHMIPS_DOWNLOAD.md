@@ -62,10 +62,6 @@ And of course you can expect:
 
 `'Hello, World!'`
 
-!!!
-NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS COMMAND WILL CRASH.  WE WILL BE UPDATING IT DURING THE UPCOMING MEETING.
-!!!
-
 ## Step 2: Downloading Visual Studio Code (vscode)
 
 ### For Windows users
@@ -113,25 +109,22 @@ NOTE: DASHMIPS IS NOT CURRENTLY ON THE LATEST VERSION, SO RUNNING THE DASHMIPS C
 
 ## Step 3: Running Mips Files through Dashmips
 
-1. Before starting on vscode, find a folder on your computer that contains Mips files which can be debugged.
-!!!
-(Note: this step will be certainly be adjusted for the students' directions)
-!!!
+1. In vscode, click on 'Open Folder' and navigate to the folder you want to use (not the file!) and click ok.
 
-2. In vscode, click on 'Open Folder' and navigate to the folder you want to use (not the file!) and click ok.
+2. You should see the list of files in the folder you opened listed on the left, and you can click on them to see their contents.
 
-3. You should see the list of files in the folder you opened listed on the left, and you can click on them to see their contents.
+3. Now, click on the 5th symbol on the left (should look like four boxes with the top right detached) labeled extensions.
 
-4. Now, click on the 5th symbol on the left (should look like four boxes with the top right detached) labeled extensions.
+4. You should be prompted to 'Search Extensions in Marketplace'. Type in Dashmips and you should see dashmips-debugger appear.
 
-5. You should be prompted to 'Search Extensions in Marketplace'. Type in Dashmips and you should see dashmips-debugger appear.
+5. Select dashmips-debugger and click install.
 
-6. Select dashmips-debugger and click install.
+6. Click on the 4th symbol of the left above extensions titled run.
 
-7. Click on the 4th symbol of the left above extensions titled run.
+7. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
 
-8. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
+8. Open and view the file that you want to debug.
 
-9. Open and view the file that you want to debug.
-
-10. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: Run Current File').
+![Play Button Image]
+(<https://github.com/nbbeeken/dashmips/wiki/images/play_button.png>)
+9. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: (Run)').
