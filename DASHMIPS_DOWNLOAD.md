@@ -110,20 +110,27 @@ And of course you can expect:
 ## Step 3: Running Mips Files through Dashmips
 
 1. In vscode, click on 'Open Folder' and navigate to the folder you want to use (not the file!) and click ok.
+![Open Folder](https://github.com/nbbeeken/dashmips/wiki/images/open_folder.png)
 
 2. You should see the list of files in the folder you opened listed on the left, and you can click on them to see their contents.
+![Open File](https://github.com/nbbeeken/dashmips/wiki/images/open_file.png)
 
-3. Now, click on the 5th symbol on the left (should look like four boxes with the top right detached) labeled extensions.
+3. Now, click on the symbol on the left (shown below) labeled extensions.
+![Extensions Button](https://github.com/nbbeeken/dashmips/wiki/images/extensions.png)
 
 4. You should be prompted to 'Search Extensions in Marketplace'. Type in Dashmips and you should see dashmips-debugger appear.
+![Search Dashmips](https://github.com/nbbeeken/dashmips/wiki/images/search_dashmips.png)
 
 5. Select dashmips-debugger and click install.
+![Dashmips-Debugger Extension](https://github.com/nbbeeken/dashmips/wiki/images/dashmips_extension.png)
 
-6. Click on the 4th symbol of the left above extensions titled run.
+6. Open and view the file that you want to debug.
+![View File](https://github.com/nbbeeken/dashmips/wiki/images/view_file.png)
 
-7. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
+7. Click on the symbol on the left (shown below) titled run.
+![Run Button](https://github.com/nbbeeken/dashmips/wiki/images/debug_button.png)
 
-8. Open and view the file that you want to debug.
+8. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
 
-![Play Button Image](https://github.com/nbbeeken/dashmips/wiki/images/play_button.png)
 9. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: (Run)').
+![Play Button](https://github.com/nbbeeken/dashmips/wiki/images/play_button.png)
