@@ -125,6 +125,5 @@ And of course you can expect:
 
 8. Open and view the file that you want to debug.
 
-![Play Button Image]
-(<https://github.com/nbbeeken/dashmips/wiki/images/play_button.png>)
+![Play Button Image](https://github.com/nbbeeken/dashmips/wiki/images/play_button.png)
 9. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: (Run)').
