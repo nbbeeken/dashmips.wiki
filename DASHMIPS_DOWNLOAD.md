@@ -113,9 +113,9 @@ And of course you can expect:
 ![Open Folder](https://github.com/nbbeeken/dashmips/wiki/images/open_folder.png)
 
 2. You should see the list of files in the folder you opened listed on the left, and you can click on them to see their contents.
-![Open File](https://github.com/nbbeeken/dashmips/wiki/images/open_file.png)
+![File List](https://github.com/nbbeeken/dashmips/wiki/images/file_list.png)
 
-3. Now, click on the symbol on the left (shown below) labeled extensions.
+3. Now, click on the symbol on the left (shown to the right) labeled extensions.
 ![Extensions Button](https://github.com/nbbeeken/dashmips/wiki/images/extensions.png)
 
 4. You should be prompted to 'Search Extensions in Marketplace'. Type in Dashmips and you should see dashmips-debugger appear.
@@ -125,12 +125,16 @@ And of course you can expect:
 ![Dashmips-Debugger Extension](https://github.com/nbbeeken/dashmips/wiki/images/dashmips_extension.png)
 
 6. Open and view the file that you want to debug.
-![View File](https://github.com/nbbeeken/dashmips/wiki/images/view_file.png)
+![Open File](https://github.com/nbbeeken/dashmips/wiki/images/open_file.png)
 
-7. Click on the symbol on the left (shown below) titled run.
+7. Click on the symbol on the left (shown to the right) titled run.
 ![Run Button](https://github.com/nbbeeken/dashmips/wiki/images/debug_button.png)
 
-8. Click 'create launch.json file' for Dashmips and the file should be automatically generated.
+8. Click 'create launch.json file' for Dashmips.
+![View File](https://github.com/nbbeeken/dashmips/wiki/images/view_file.png)
 
-9. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: (Run)').
+9. Click on "Add Configuration" and then select "Dashmips (Run)" from the list.
+![Add Config](https://github.com/nbbeeken/dashmips/wiki/images/config.png)
+
+10. Use the green play button on the top left to run and debug your Mips files (should be labeled with 'Dashmips: (Run)').
 ![Play Button](https://github.com/nbbeeken/dashmips/wiki/images/play_button.png)
